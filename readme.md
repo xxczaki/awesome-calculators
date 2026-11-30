@@ -73,6 +73,7 @@ Is your project mentioned in this list? See [mentioned.md](https://github.com/xx
 - [Clcalc.net](https://clcalc.net/) - Open-Source command-line style arbitrary precision calculator with mathematical, scientific, programming functions and more.
 - [Desmos](https://www.desmos.com/) - Online set of tools related to math, including a set of calculators, exams and more.
 - [Geogebra](https://www.geogebra.org/) - Free online math tools for graphing, geometry, 3D, and more. Includes interactive graphical calculator.
+- [GameTax](https://gametax.online/) - Exact in-game market-tax, gold-to-USD, gold-farming, and streamer income-tax calculator for WoW, EVE Online, FFXIV, Guild Wars 2, Albion Online, and Old School RuneScape. Open-source, runs in the browser.
 
 ## Resources
 
