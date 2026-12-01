@@ -41,6 +41,7 @@ Is your project mentioned in this list? See [mentioned.md](https://github.com/xx
 - [in-line calculator (AutoHotkey Calculator)](https://github.com/davebrny/in-line-calculator) - Interface-less calculator for Windows that lets you do basic math without having to leave the line you're typing on.
 - [Old Windows 7/8 Calculator in Windows 10](https://winaero.com/download.php?view.1795) - Opportunity to use old Windows 7/8 calculator in Windows 10.
 - [GraphCal](http://www.graphcalc.com/) - Professional calculator with unique features.
+- [NumLock Calc Pro](https://numlockcalc.com/) - Expression calculator that pops up on the NumLock key over any program; type `2400 + 15%` and see the result as you type, exact big integers, 46 languages (freemium).
 
 ### Mac
 - [Numi](https://numi.io/) - Beautiful calculator with great features, including unit & time zone conversion.
