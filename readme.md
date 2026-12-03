@@ -73,6 +73,7 @@ Is your project mentioned in this list? See [mentioned.md](https://github.com/xx
 - [Clcalc.net](https://clcalc.net/) - Open-Source command-line style arbitrary precision calculator with mathematical, scientific, programming functions and more.
 - [Desmos](https://www.desmos.com/) - Online set of tools related to math, including a set of calculators, exams and more.
 - [Geogebra](https://www.geogebra.org/) - Free online math tools for graphing, geometry, 3D, and more. Includes interactive graphical calculator.
+- [SafetyCodePrep Boiler & R-717 Calculators](https://safetycodeprep.com/tools/ammonia-r717-pt-superheat-calculator/) - Free zero-login web calculators for industrial R-717 ammonia P-T superheat, PSIA compression ratio, ASME boiler blowdown, and hydrostatic head math.
 
 ## Resources
 
