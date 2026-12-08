@@ -74,6 +74,8 @@ Is your project mentioned in this list? See [mentioned.md](https://github.com/xx
 - [Desmos](https://www.desmos.com/) - Online set of tools related to math, including a set of calculators, exams and more.
 - [Geogebra](https://www.geogebra.org/) - Free online math tools for graphing, geometry, 3D, and more. Includes interactive graphical calculator.
 
+- [500Toolbox](https://www.500toolbox.com/) - Free online calculators, including EMI and loan calculators, as part of a collection of 500+ tools for PDF, image, conversion and developer tasks, with no sign-up required.
+
 ## Resources
 
 ### Communities
