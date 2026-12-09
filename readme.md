@@ -78,7 +78,6 @@ Is your project mentioned in this list? See [mentioned.md](https://github.com/xx
 ## Resources
 
 ### Communities
-
 - [Calculators Subreddit](https://www.reddit.com/r/calculators/) - The place to share tips, tricks, and games regarding graphing or high powered calculators.
 - [Mathematics Stack Exchange](https://math.stackexchange.com/) - Great place to ask questions about math.
 - [MathOverflow](https://mathoverflow.net/) - Question & Answer site for professional mathematicians.
