@@ -74,6 +74,8 @@ Is your project mentioned in this list? See [mentioned.md](https://github.com/xx
 - [Desmos](https://www.desmos.com/) - Online set of tools related to math, including a set of calculators, exams and more.
 - [Geogebra](https://www.geogebra.org/) - Free online math tools for graphing, geometry, 3D, and more. Includes interactive graphical calculator.
 
+- [ATAR Score Calculator](https://atarscore.com/) - Free Australia ATAR score calculator for Year 12 students.
+
 ## Resources
 
 ### Communities
