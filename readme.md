@@ -73,6 +73,7 @@ Is your project mentioned in this list? See [mentioned.md](https://github.com/xx
 - [Clcalc.net](https://clcalc.net/) - Open-Source command-line style arbitrary precision calculator with mathematical, scientific, programming functions and more.
 - [Desmos](https://www.desmos.com/) - Online set of tools related to math, including a set of calculators, exams and more.
 - [Geogebra](https://www.geogebra.org/) - Free online math tools for graphing, geometry, 3D, and more. Includes interactive graphical calculator.
+- [Connector Clearance Calculator](https://mm7382.github.io/pec-ai-agent-training/connector-offset-clearance-calculator.html) - Checks a rectangular panel opening against a plug housing and returns the tightest edge gap, including centre offset and alignment tolerances.
 
 ## Resources
 
