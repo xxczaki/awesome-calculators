@@ -72,7 +72,8 @@ Is your project mentioned in this list? See [mentioned.md](https://github.com/xx
 - [Calculator.net](http://www.calculator.net/) - Huge collection of various calculators.
 - [Clcalc.net](https://clcalc.net/) - Open-Source command-line style arbitrary precision calculator with mathematical, scientific, programming functions and more.
 - [Desmos](https://www.desmos.com/) - Online set of tools related to math, including a set of calculators, exams and more.
-- [Geogebra](https://www.geogebra.org/) - Free online math tools for graphing, geometry, 3D, and more. Includes interactive graphical calculator.
+- [Geogebra](https://www.geogebra.org/) - Free online math tools for graphing, geometry, 3D, and more.
+- [SitPanda](https://sitpanda.com) - 62 free calculators tested against 1,400+ known answers, with show-your-working steps and compare mode. Includes interactive graphical calculator.
 
 ## Resources
 
