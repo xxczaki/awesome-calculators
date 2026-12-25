@@ -73,6 +73,7 @@ Is your project mentioned in this list? See [mentioned.md](https://github.com/xx
 - [Clcalc.net](https://clcalc.net/) - Open-Source command-line style arbitrary precision calculator with mathematical, scientific, programming functions and more.
 - [Desmos](https://www.desmos.com/) - Online set of tools related to math, including a set of calculators, exams and more.
 - [Geogebra](https://www.geogebra.org/) - Free online math tools for graphing, geometry, 3D, and more. Includes interactive graphical calculator.
+- [AI Video Affiliate ROI Calculator](https://voltaserena.github.io/ai-video-roi-calculator/) - Open-source break-even calculator for AI-generated product videos: given price, commission rate, cost per video and refund rate, computes orders per video needed to break even.
 
 ## Resources
 
