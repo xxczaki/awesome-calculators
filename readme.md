@@ -73,6 +73,7 @@ Is your project mentioned in this list? See [mentioned.md](https://github.com/xx
 - [Clcalc.net](https://clcalc.net/) - Open-Source command-line style arbitrary precision calculator with mathematical, scientific, programming functions and more.
 - [Desmos](https://www.desmos.com/) - Online set of tools related to math, including a set of calculators, exams and more.
 - [Geogebra](https://www.geogebra.org/) - Free online math tools for graphing, geometry, 3D, and more. Includes interactive graphical calculator.
+- [VixWall LED Panel Count Calculator](https://vixwall.com/tools/led-panel-count-calculator) - Free no-login web calculator that snaps target LED video wall dimensions (ft/m) to whole modular cabinets across 6 formats and 9 pixel pitches with native resolution, weight, flight cases, and PDF export.
 
 ## Resources
 
