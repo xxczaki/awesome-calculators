@@ -54,7 +54,7 @@ Is your project mentioned in this list? See [mentioned.md](https://github.com/xx
 
 ### Cross-Platform
 - [Parsify Desktop](https://parsify.app) - Extendable calculator for the 21st Century.
-- [Simple Electron Calculator](https://github.com/DCKT/electron-calculator) - Basic, cross-platform calculator made with Electron.
+- - [Simple Electron Calculator](https://github.com/DCKT/electron-calculator) - Basic, cross-platform calculator made with Electron.
 - [elcalc](https://github.com/xxczaki/elcalc) - Calculator with simple & beautiful interface.
 - [Material Design Calculator](https://github.com/lirios/calculator) - Cross-platform material design calculator.
 - [SpeedCrunch](http://www.speedcrunch.org/) - High-precision scientific calculator featuring a fast, keyboard-driven user interface.
@@ -73,6 +73,7 @@ Is your project mentioned in this list? See [mentioned.md](https://github.com/xx
 - [Clcalc.net](https://clcalc.net/) - Open-Source command-line style arbitrary precision calculator with mathematical, scientific, programming functions and more.
 - [Desmos](https://www.desmos.com/) - Online set of tools related to math, including a set of calculators, exams and more.
 - [Geogebra](https://www.geogebra.org/) - Free online math tools for graphing, geometry, 3D, and more. Includes interactive graphical calculator.
+- [Calculator Guide](https://calculator-guide.com/math-calculators/) - Free math calculators with step-by-step guides, formulas, and worked examples.
 
 ## Resources
 
