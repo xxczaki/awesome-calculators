@@ -54,7 +54,7 @@ Is your project mentioned in this list? See [mentioned.md](https://github.com/xx
 
 ### Cross-Platform
 - [Parsify Desktop](https://parsify.app) - Extendable calculator for the 21st Century.
-- - [Simple Electron Calculator](https://github.com/DCKT/electron-calculator) - Basic, cross-platform calculator made with Electron.
+- [Simple Electron Calculator](https://github.com/DCKT/electron-calculator) - Basic, cross-platform calculator made with Electron.
 - [elcalc](https://github.com/xxczaki/elcalc) - Calculator with simple & beautiful interface.
 - [Material Design Calculator](https://github.com/lirios/calculator) - Cross-platform material design calculator.
 - [SpeedCrunch](http://www.speedcrunch.org/) - High-precision scientific calculator featuring a fast, keyboard-driven user interface.
