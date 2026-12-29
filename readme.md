@@ -24,6 +24,7 @@ Is your project mentioned in this list? See [mentioned.md](https://github.com/xx
 ## Calculator apps:
 
 ### Android
+- [Loan Calculator](https://play.google.com/store/apps/details?id=com.play3rs.loancalc) - Estimates fixed-rate loan payments and displays an amortization schedule.
 - [HiPER Scientific Calculator](https://play.google.com/store/apps/details?id=cz.hipercalc&hl=en) - Advanced scientific calculator, with lots of features, for example result history and themes.
 - [Calculator ++](https://play.google.com/store/apps/details?id=org.solovyev.android.calculator&hl=en) - Scientific calculator with modern, Google Material Design interface.
 - [Google Calculator](https://play.google.com/store/apps/details?id=com.google.android.calculator&hl=en) - Official calculator from Google.
