@@ -1,6 +1,6 @@
 # Awesome Calculators [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[<img src="https://i.imgur.com/9q98DcX.png" align="right" width="120" alt="Awesome Calculators logo">](https://github.com/xxczaki/awesome-calculators)
+[<img src="https://i.imgur.com/9q98DcX.png" align="right" width="120">](https://github.com/xxczaki/awesome-calculators)
 
 > A curated list of resources related to calculators!
 
@@ -102,3 +102,5 @@ Is your project mentioned in this list? See [mentioned.md](https://github.com/xx
 [![CC0](http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 
 To the extent possible under law, [Antoni Kepinski](https://akepinski.me) has waived all copyright and related or neighboring rights to this work.
+
+
